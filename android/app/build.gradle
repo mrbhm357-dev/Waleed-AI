@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'ai.waleed.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'ai.waleed.app'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+        // Replace this with your deployed HTTPS website URL before building.
+        buildConfigField 'String', 'WALEED_WEB_URL', '"https://YOUR-WALEED-WEBSITE.example"'
+    }
+    buildFeatures { buildConfig true }
+}
